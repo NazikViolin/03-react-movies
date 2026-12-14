@@ -3,7 +3,7 @@
 A movie search app built with React and TypeScript. Search for movies by title and see the results from The Movie Database (TMDB).
 
 ## Live demo
-<PASTE FULL VERCEL LINK>
+https://03-react-movies-nazar-0529.vercel.app
 
 ## Features
 - Search movies by title
